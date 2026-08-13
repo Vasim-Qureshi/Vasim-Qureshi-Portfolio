@@ -149,7 +149,7 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.35 }}
             className="mt-14 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-ink-700 pt-6 font-mono-tight text-xs text-mist-600"
           >
-            <span>05+ shipped projects</span>
+            <span>14+ live projects</span>
             <span className="hidden h-1 w-1 rounded-full bg-ink-600 sm:block" />
             <span>MERN &amp; Next.js</span>
             <span className="hidden h-1 w-1 rounded-full bg-ink-600 sm:block" />

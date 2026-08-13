@@ -22,7 +22,7 @@ npm start
 
 ## What's included
 
-- Full one-page layout: Hero, About, Skills, Tech Stack marquee, Services, Projects, Experience, Certificates, Testimonials, Contact, Footer
+- Full one-page layout: Hero, About, Skills, Key Achievements (8 grouped, expandable categories), Tech Stack marquee, Services, Projects (14 live deployed projects), Experience, Certificates, Testimonials, Contact, Footer
 - Sticky, scroll-aware header with mobile menu
 - Dark/light theme toggle with system-theme detection (`next-themes`)
 - Animated "live-typing" code editor as the hero's signature visual
@@ -41,7 +41,7 @@ npm start
 ## Before you deploy, replace these placeholders
 
 - `constants/site.ts` — update email, social links, and domain URL
-- `public/images/projects/*.svg` — swap in real project screenshots (use `.png`/`.jpg`, update `lib/data/projects.ts` paths)
+- `public/images/projects/*.svg` — all 14 project cards currently use generated placeholder thumbnails; swap in real screenshots (use `.png`/`.jpg`, update paths in `lib/data/projects.ts`). Live demo links are already real and working.
 - `public/resume-vasim-qureshi.pdf` — add your actual resume (referenced by the "Download Resume" button)
 - `public/og-image.png` — add a 1200×630 social preview image
 - `app/layout.tsx` — the JSON-LD schema and metadata pull from `constants/site.ts`, so updating that file covers most of it

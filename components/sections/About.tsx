@@ -17,7 +17,7 @@ const FOCUS_AREAS = [
 ];
 
 const STATS = [
-  { label: "Projects shipped", value: "5+" },
+  { label: "Projects shipped", value: "14+" },
   { label: "Years building", value: "2+" },
   { label: "Stack", value: "MERN" },
   { label: "Formal degree", value: "None" },

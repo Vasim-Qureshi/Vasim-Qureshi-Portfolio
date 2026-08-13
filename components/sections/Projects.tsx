@@ -18,7 +18,7 @@ export function Projects() {
         <SectionHeading
           eyebrow="// 04_projects"
           title="Selected work"
-          description="Real products built end-to-end — from schema design to deployment."
+          description="Live, deployed projects — from schema design to production. Every link below is a working application."
           className="mb-16"
         />
 
@@ -72,18 +72,24 @@ export function Projects() {
                   </div>
 
                   <div className="mt-6 flex items-center gap-4 border-t border-ink-700 pt-5">
-                    <a
-                      href={project.github ?? "#"}
-                      className="inline-flex items-center gap-1.5 font-mono-tight text-sm text-mist-400 transition-colors hover:text-mist-100"
-                    >
-                      <Github size={15} /> Code
-                    </a>
-                    <a
-                      href={project.demo ?? "#"}
-                      className="inline-flex items-center gap-1.5 font-mono-tight text-sm text-brass-400 transition-colors hover:text-brass-300"
-                    >
-                      <ExternalLink size={15} /> Live Demo
-                    </a>
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        className="inline-flex items-center gap-1.5 font-mono-tight text-sm text-mist-400 transition-colors hover:text-mist-100"
+                      >
+                        <Github size={15} /> Code
+                      </a>
+                    )}
+                    {project.demo && (
+                      <a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 font-mono-tight text-sm text-brass-400 transition-colors hover:text-brass-300"
+                      >
+                        <ExternalLink size={15} /> Live Demo
+                      </a>
+                    )}
                   </div>
                 </div>
               </GlassCard>
