@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+@theme {
+  /* Base surfaces */
+  --color-ink-950: #05070a;
+  --color-ink-900: #0b0f14;
+  --color-ink-800: #12181f;
+  --color-ink-700: #1a222b;
+  --color-ink-600: #232d38;
+  --color-ink-500: #384453;
+
+  /* Text */
+  --color-mist-100: #f3f6f9;
+  --color-mist-200: #e7ecf2;
+  --color-mist-400: #aab4c0;
+  --color-mist-600: #8b95a1;
+  --color-mist-800: #5c6774;
+
+  /* Accent: brass/amber - warm, engineered, not neon */
+  --color-brass-300: #f3c579;
+  --color-brass-400: #e8a33d;
+  --color-brass-500: #d18f2c;
+  --color-brass-600: #a86f1f;
+
+  /* Accent secondary: signal teal - used sparingly for "syntax" highlights */
+  --color-signal-400: #4fd1c5;
+  --color-signal-500: #2fb8ac;
+
+  --font-display: var(--font-display-loaded), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-body-loaded), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono-loaded), ui-monospace, "SFMono-Regular", monospace;
+
+  --animate-blink: blink 1s steps(1) infinite;
+  --animate-float-slow: float 8s ease-in-out infinite;
+  --animate-float-slower: float 12s ease-in-out infinite;
+  --animate-grain: grain 8s steps(10) infinite;
+  --animate-marquee: marquee 28s linear infinite;
+
+  @keyframes blink {
+    50% { opacity: 0; }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) translateX(0px); }
+    50% { transform: translateY(-18px) translateX(8px); }
+  }
+  @keyframes grain {
+    0%, 100% { transform: translate(0,0); }
+    10% { transform: translate(-2%,-4%); }
+    30% { transform: translate(3%,2%); }
+    50% { transform: translate(-3%,4%); }
+    70% { transform: translate(2%,-3%); }
+    90% { transform: translate(-2%,3%); }
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+:root {
+  color-scheme: dark;
+}
+
+/* Light theme override — toggled via next-themes adding class="light" to <html> */
+.light {
+  color-scheme: light;
+  --color-ink-950: #ffffff;
+  --color-ink-900: #f7f5f1;
+  --color-ink-800: #ffffff;
+  --color-ink-700: #eeece6;
+  --color-ink-600: #e2ded4;
+  --color-ink-500: #cfc9ba;
+
+  --color-mist-100: #14181d;
+  --color-mist-200: #1d232a;
+  --color-mist-400: #4d5560;
+  --color-mist-600: #6b7480;
+  --color-mist-800: #8b95a1;
+}
+
+* {
+  border-color: var(--color-ink-600);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: var(--color-ink-900);
+  color: var(--color-mist-200);
+  font-family: var(--font-body);
+}
+
+::selection {
+  background: var(--color-brass-400);
+  color: var(--color-ink-950);
+}
+
+/* Visible keyboard focus ring, accessibility requirement */
+:focus-visible {
+  outline: 2px solid var(--color-brass-400);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ink-900);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-ink-600);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-ink-500);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.container-px {
+  padding-left: clamp(1.25rem, 5vw, 6rem);
+  padding-right: clamp(1.25rem, 5vw, 6rem);
+}
+
+.bg-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, var(--color-mist-600) 8%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--color-mist-600) 8%, transparent) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.font-mono-tight {
+  font-family: var(--font-mono);
+  letter-spacing: -0.01em;
+}

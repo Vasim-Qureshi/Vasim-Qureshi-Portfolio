@@ -1,0 +1,132 @@
+import {
+  SkillGroup,
+  ServiceItem,
+  ExperienceItem,
+  Testimonial,
+  CertificateItem,
+} from "@/types";
+
+export const skillGroups: SkillGroup[] = [
+  {
+    category: "Frontend",
+    items: [
+      { name: "React", level: 92 },
+      { name: "Next.js", level: 90 },
+      { name: "TypeScript", level: 82 },
+      { name: "Tailwind CSS", level: 94 },
+      { name: "Redux", level: 78 },
+      { name: "JavaScript (ES6+)", level: 92 },
+    ],
+  },
+  {
+    category: "Backend",
+    items: [
+      { name: "Node.js", level: 88 },
+      { name: "Express.js", level: 86 },
+      { name: "MongoDB", level: 85 },
+      { name: "REST APIs", level: 90 },
+      { name: "JWT Auth", level: 84 },
+      { name: "Cloudinary", level: 80 },
+    ],
+  },
+  {
+    category: "Tools & Platforms",
+    items: [
+      { name: "Git & GitHub", level: 90 },
+      { name: "Postman", level: 88 },
+      { name: "VS Code", level: 95 },
+      { name: "Figma", level: 70 },
+      { name: "Vercel", level: 88 },
+      { name: "Render", level: 82 },
+    ],
+  },
+  {
+    category: "AI-Assisted Development",
+    items: [
+      { name: "Prompt Engineering", level: 90 },
+      { name: "ChatGPT", level: 92 },
+      { name: "Claude", level: 92 },
+      { name: "Cursor", level: 85 },
+      { name: "GitHub Copilot", level: 80 },
+    ],
+  },
+];
+
+export const services: ServiceItem[] = [
+  {
+    title: "Website Development",
+    description:
+      "End-to-end business websites and landing pages built for speed and conversion.",
+    icon: "Globe",
+    deliverables: ["Business websites", "Landing pages", "Responsive builds"],
+  },
+  {
+    title: "Admin Dashboards",
+    description:
+      "Custom dashboards for managing operations, inventory, and reporting.",
+    icon: "LayoutDashboard",
+    deliverables: ["Role-based access", "Data visualization", "CRUD workflows"],
+  },
+  {
+    title: "AI & API Integration",
+    description:
+      "Wiring AI models and third-party services directly into your product.",
+    icon: "Sparkles",
+    deliverables: ["OpenAI integration", "Automation workflows", "Webhooks"],
+  },
+  {
+    title: "Performance & SEO",
+    description:
+      "Faster load times, cleaner Core Web Vitals, and better search visibility.",
+    icon: "Gauge",
+    deliverables: ["Core Web Vitals audit", "Technical SEO", "Bug fixing"],
+  },
+];
+
+export const experience: ExperienceItem[] = [
+  {
+    role: "Independent Full Stack Web Developer",
+    org: "Self-Employed",
+    period: "Ongoing",
+    summary:
+      "Designing, building, and shipping production web applications end-to-end for clients and independent products.",
+    points: [
+      "Developed multiple real-world web applications across SaaS, business, and directory categories",
+      "Built production-ready, fully responsive websites for local and client businesses",
+      "Integrated third-party APIs including Google Places, Cloudinary, and OpenAI",
+      "Diagnosed and fixed complex bugs across frontend and backend layers",
+      "Optimized application performance and Core Web Vitals",
+      "Used Git and GitHub for structured version control across every project",
+      "Adopted AI-assisted development workflows to ship faster without sacrificing code quality",
+    ],
+  },
+];
+
+export const certificates: CertificateItem[] = [
+  {
+    title: "Full Stack Web Development (MERN Stack)",
+    issuer: "Certified Program",
+    year: "2024",
+  },
+];
+
+export const testimonials: Testimonial[] = [
+  {
+    name: "Aman Sharma",
+    role: "Owner, Local Fitness Business",
+    quote:
+      "Vasim rebuilt our site from scratch and it finally loads fast and looks credible on mobile. Bookings from the site went up within the first month.",
+  },
+  {
+    name: "Priya Nanda",
+    role: "Founder, Salon Chain",
+    quote:
+      "He understood exactly what a real business needed — not just a template. Clear communication and delivered on time.",
+  },
+  {
+    name: "Rohit Malhotra",
+    role: "Operations Lead, Auto Workshop",
+    quote:
+      "The management system he built replaced three spreadsheets we were juggling. Support after launch has been just as solid.",
+  },
+];

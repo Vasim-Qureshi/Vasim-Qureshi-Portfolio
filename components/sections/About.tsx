@@ -1,0 +1,96 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { SectionHeading } from "@/components/ui/SectionHeading";
+import { GlassCard } from "@/components/ui/GlassCard";
+import { SITE } from "@/constants/site";
+
+const FOCUS_AREAS = [
+  "MERN Stack",
+  "Next.js",
+  "AI-Assisted Development",
+  "REST APIs",
+  "Authentication",
+  "Performance Optimization",
+  "Prompt Engineering",
+  "Deployment & SEO",
+];
+
+const STATS = [
+  { label: "Projects shipped", value: "5+" },
+  { label: "Years building", value: "2+" },
+  { label: "Stack", value: "MERN" },
+  { label: "Formal degree", value: "None" },
+];
+
+export function About() {
+  return (
+    <section id="about" className="container-px mx-auto max-w-7xl py-28 sm:py-36">
+      <div className="grid gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
+        <SectionHeading
+          // eyebrow="// 01_about"
+          title="No degree. No company badge. Just shipped software."
+          description={`I'm ${SITE.name}, a self-taught Full Stack Developer based in ${SITE.location}. I learned by building — real, working products, not just tutorials.`}
+        />
+
+        <div className="space-y-8">
+          <motion.p
+            initial={{ opacity: 0, y: 14 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-80px" }}
+            transition={{ duration: 0.55 }}
+            className="text-mist-400 leading-relaxed"
+          >
+            I don&apos;t have a college degree or a company on my resume — what I
+            have is a portfolio of production applications built end-to-end:
+            SaaS platforms, business websites, and internal tools, using the
+            MERN stack and Next.js. I treat AI tools like Claude and Cursor as
+            part of my engineering process, not a shortcut — they help me move
+            faster while I stay responsible for every line that ships.
+          </motion.p>
+
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+            {STATS.map((stat, i) => (
+              <motion.div
+                key={stat.label}
+                initial={{ opacity: 0, y: 14 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-80px" }}
+                transition={{ duration: 0.5, delay: i * 0.06 }}
+              >
+                <GlassCard className="p-4">
+                  <p className="font-display text-2xl text-brass-400">
+                    {stat.value}
+                  </p>
+                  <p className="mt-1 font-mono-tight text-xs text-mist-600">
+                    {stat.label}
+                  </p>
+                </GlassCard>
+              </motion.div>
+            ))}
+          </div>
+
+          <div>
+            <p className="mb-3 font-mono-tight text-xs text-mist-600">
+              {"// core focus areas"}
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {FOCUS_AREAS.map((area, i) => (
+                <motion.span
+                  key={area}
+                  initial={{ opacity: 0, scale: 0.9 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  viewport={{ once: true, margin: "-80px" }}
+                  transition={{ duration: 0.35, delay: i * 0.03 }}
+                  className="rounded-full border border-ink-600 bg-ink-800/50 px-3.5 py-1.5 text-sm text-mist-200"
+                >
+                  {area}
+                </motion.span>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
