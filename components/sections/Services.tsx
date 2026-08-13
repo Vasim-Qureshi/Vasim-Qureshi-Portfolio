@@ -17,7 +17,7 @@ export function Services() {
   return (
     <section id="services" className="container-px mx-auto max-w-7xl py-28 sm:py-36">
       <SectionHeading
-        eyebrow="// 03_services"
+        // eyebrow="// 03_services"
         title="What I can build for you"
         description="Scoped, production-ready engagements — from a single landing page to a full internal platform."
         className="mb-16"

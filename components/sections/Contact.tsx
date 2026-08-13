@@ -23,7 +23,7 @@ export function Contact() {
       <div className="grid gap-16 lg:grid-cols-[0.8fr_1fr]">
         <div>
           <SectionHeading
-            eyebrow="// 07_contact"
+            // eyebrow="// 07_contact"
             title="Let's build something that ships"
             description="Have a project, a role, or just a question about the stack? I read every message myself."
             className="mb-10"

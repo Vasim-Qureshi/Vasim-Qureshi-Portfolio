@@ -11,7 +11,7 @@ export function Experience() {
       <div className="grid gap-16 lg:grid-cols-[1fr_0.6fr]">
         <div>
           <SectionHeading
-            eyebrow="// 05_experience"
+            // eyebrow="// 05_experience"
             title="Where the work actually happened"
             className="mb-12"
           />

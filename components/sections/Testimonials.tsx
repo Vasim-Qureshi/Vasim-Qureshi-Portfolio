@@ -13,7 +13,7 @@ export function Testimonials() {
       className="container-px mx-auto max-w-7xl py-28 sm:py-36"
     >
       <SectionHeading
-        eyebrow="// 06_testimonials"
+        // eyebrow="// 06_testimonials"
         title="What clients say after launch"
         align="center"
         className="mb-16"

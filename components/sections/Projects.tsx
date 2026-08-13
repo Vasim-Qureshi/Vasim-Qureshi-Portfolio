@@ -16,7 +16,7 @@ export function Projects() {
     >
       <div className="container-px mx-auto max-w-7xl">
         <SectionHeading
-          eyebrow="// 04_projects"
+          // eyebrow="// 04_projects"
           title="Selected work"
           description="Live, deployed projects — from schema design to production. Every link below is a working application."
           className="mb-16"

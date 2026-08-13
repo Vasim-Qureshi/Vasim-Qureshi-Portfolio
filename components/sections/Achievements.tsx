@@ -39,7 +39,7 @@ export function Achievements() {
     >
       <div className="container-px mx-auto max-w-5xl">
         <SectionHeading
-          eyebrow="// 03_achievements"
+          // eyebrow="// 03_achievements"
           title="Key Achievements"
           description="Practical range built across real projects — architecture, integrations, DevOps, and product thinking."
           className="mb-14"
