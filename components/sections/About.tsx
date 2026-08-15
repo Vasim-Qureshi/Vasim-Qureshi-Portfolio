@@ -41,12 +41,12 @@ export function About() {
             transition={{ duration: 0.55 }}
             className="text-mist-400 leading-relaxed"
           >
-            I don&apos;t have a college degree or a company on my resume — what I
-            have is a portfolio of production applications built end-to-end:
-            SaaS platforms, business websites, and internal tools, using the
-            MERN stack and Next.js. I treat AI tools like Claude and Cursor as
-            part of my engineering process, not a shortcut — they help me move
-            faster while I stay responsible for every line that ships.
+            My portfolio reflects hands-on experience across SaaS platforms, business websites, dashboards, internal tools, and custom web applications — primarily built with the MERN stack and Next.js.
+            I’m a self-taught full-stack developer focused on building real-world, production-ready applications from the ground up.
+            I work across the entire development lifecycle, from planning and architecture to UI development, backend APIs, database integration, authentication, deployment, optimization, and maintenance.
+            I also use modern AI development tools such as Claude and ChatGPT as part of my engineering workflow. They help me research, iterate, debug, and move faster — but I remain responsible for understanding, reviewing, testing, and maintaining everything that ships.
+            I may not have a traditional computer science degree or years of corporate experience, but I’ve built my skills through continuous learning, hands-on development, problem-solving, and actually shipping projects.
+            <div>“I believe skills are demonstrated by what you build, how you solve problems, and what you can ship — not just by what’s written on a resume.”</div>
           </motion.p>
 
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
