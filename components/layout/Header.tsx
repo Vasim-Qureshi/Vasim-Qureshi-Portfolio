@@ -129,17 +129,8 @@ export function Header() {
      * 3. mobile menu closing
      */
     setTimeout(() => {
-      const header = document.querySelector("header");
-
-      const headerHeight = header
-        ? header.getBoundingClientRect().height
-        : 64;
-
       const targetPosition =
-        target.getBoundingClientRect().top +
-        window.scrollY -
-        headerHeight -
-        8;
+        target.getBoundingClientRect().top + window.scrollY;
 
       window.scrollTo({
         top: Math.max(0, targetPosition),
