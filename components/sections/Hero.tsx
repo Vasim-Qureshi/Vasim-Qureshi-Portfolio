@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowDown, Download, CircleDot } from "lucide-react";
-
+import Link from "next/link";
 import { SITE } from "@/constants/site";
 import { Button } from "@/components/ui/Button";
 
@@ -179,8 +179,8 @@ export function Hero() {
             className="mt-8 flex flex-col items-stretch gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4"
           >
             {/* Hire Me */}
-            <a
-              href="#contact"
+            <Link
+              href="/hire"
               className="w-full sm:w-auto"
             >
               <Button
@@ -193,10 +193,10 @@ export function Hero() {
                   className="-rotate-90"
                 />
               </Button>
-            </a>
+            </Link>
 
             {/* Resume */}
-            <a
+            <Link
               href="/resume-vasim-qureshi.pdf"
               download
               className="w-full sm:w-auto"
@@ -208,15 +208,15 @@ export function Hero() {
                 <Download size={15} />
                 Download Resume
               </Button>
-            </a>
+            </Link>
 
             {/* Projects */}
-            <a
+            <Link
               href="#projects"
               className="py-1 text-center font-mono-tight text-sm text-mist-400 underline decoration-ink-600 underline-offset-4 transition-colors hover:text-brass-300 hover:decoration-brass-400 sm:py-0"
             >
               View Projects →
-            </a>
+            </Link>
           </motion.div>
 
           {/* Stats */}

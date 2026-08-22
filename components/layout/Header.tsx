@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import {
   AnimatePresence,
   motion,
@@ -169,9 +170,9 @@ export function Header() {
         )}
       >
         {/* Logo */}
-        <a
-          href="#top"
-          onClick={(event) => handleAnchorClick(event, "#top")}
+        <Link
+          href="/"
+          onClick={(event) => handleAnchorClick(event, "/")}
           className={cn(
             "shrink-0",
             "font-display font-medium tracking-tight",
@@ -181,7 +182,7 @@ export function Header() {
           )}
         >
           Vasim<span className="text-brass-400">Qureshi</span>
-        </a>
+        </Link>
 
         {/* Desktop Navigation */}
         <nav
@@ -194,7 +195,7 @@ export function Header() {
           )}
         >
           {NAV_LINKS.map((link) => (
-            <a
+            <Link
               key={link.href}
               href={link.href}
               onClick={(event) =>
@@ -209,7 +210,7 @@ export function Header() {
               )}
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
@@ -217,12 +218,7 @@ export function Header() {
         <div className="hidden shrink-0 items-center gap-2.5 md:flex lg:gap-3">
           <ThemeToggle />
 
-          <a
-            href="#contact"
-            onClick={(event) =>
-              handleAnchorClick(event, "#contact")
-            }
-          >
+          <Link href="/hire">
             <Button
               variant="primary"
               className={cn(
@@ -233,7 +229,7 @@ export function Header() {
             >
               Hire Me
             </Button>
-          </a>
+          </Link>
         </div>
 
         {/* Mobile Actions */}
@@ -360,7 +356,7 @@ export function Header() {
                 {/* Navigation Links */}
                 <nav className="flex flex-col gap-1">
                   {NAV_LINKS.map((link) => (
-                    <a
+                    <Link
                       key={link.href}
                       href={link.href}
                       onClick={(event) =>
@@ -379,18 +375,12 @@ export function Header() {
                       )}
                     >
                       {link.label}
-                    </a>
+                    </Link>
                   ))}
                 </nav>
 
                 {/* Mobile CTA */}
-                <a
-                  href="#contact"
-                  onClick={(event) =>
-                    handleAnchorClick(event, "#contact")
-                  }
-                  className="mt-3 block sm:mt-4"
-                >
+                <Link href="/hire" className="mt-3 block sm:mt-4">
                   <Button
                     variant="primary"
                     className={cn(
@@ -401,7 +391,7 @@ export function Header() {
                   >
                     Hire Me
                   </Button>
-                </a>
+                </Link>
               </div>
             </motion.div>
           </>
