@@ -87,14 +87,18 @@ export function Header() {
     event: React.MouseEvent<HTMLAnchorElement>,
     href: string
   ) => {
-    // Only handle same-page hash links
-    if (!href.startsWith("#")) {
+    const isHashLink = href.startsWith("#") || href.startsWith("/#");
+    const url = new URL(href, window.location.href);
+
+    // Let links to other pages use normal Next.js navigation, but close the menu.
+    if (!isHashLink || url.pathname !== window.location.pathname) {
+      setOpen(false);
       return;
     }
 
     event.preventDefault();
 
-    const targetId = href.substring(1);
+    const targetId = url.hash.substring(1);
 
     // Special case: #top
     if (targetId === "top" || targetId === "") {
