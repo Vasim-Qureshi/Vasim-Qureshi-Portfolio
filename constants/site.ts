@@ -3,7 +3,7 @@ export const SITE = {
   role: "Full Stack Web Developer",
   tagline: "Building Modern, Fast & AI-Powered Web Applications",
   url: "https://vasimqureshi.dev",
-  email: "hello@vasimqureshi.dev",
+  email: "vasimqureshi2025@gmail.com",
   location: "Jaipur, Rajasthan, India",
   social: {
     github: "https://github.com/vasim-qureshi",

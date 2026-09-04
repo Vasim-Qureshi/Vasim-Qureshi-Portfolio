@@ -73,7 +73,10 @@ export function Experience() {
                     {cert.title}
                   </p>
                   <p className="mt-1 font-mono-tight text-xs text-mist-600">
-                    {cert.issuer} · {cert.year}
+                    {cert.issuer}
+                  </p>
+                  <p className="mt-1 font-mono-tight text-xs text-mist-600">
+                    {cert.year}
                   </p>
                 </GlassCard>
               </motion.div>
@@ -83,7 +86,7 @@ export function Experience() {
                 Secondary Education
               </p>
               <p className="mt-1 font-mono-tight text-xs text-mist-600">
-                Foundation · Self-directed technical learning since
+                Foundation · Shree Jain Swatamber Terapanthi Senior Secondary School, Jaipur, Rajasthan.
               </p>
             </GlassCard>
           </div>

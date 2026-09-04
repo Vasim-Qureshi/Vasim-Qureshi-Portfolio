@@ -104,9 +104,9 @@ export const experience: ExperienceItem[] = [
 
 export const certificates: CertificateItem[] = [
   {
-    title: "Full Stack Web Development (MERN Stack)",
-    issuer: "Certified Program",
-    year: "2024",
+    title: "Skill Academy / Testbook — Certificate",
+    issuer: "Program: Full Stack Development Career Program (ChatGPT Included)",
+    year: "Program Duration: August 2024 – April 2025 | Date of Issue: 11-Jul-2025",
   },
 ];
 
