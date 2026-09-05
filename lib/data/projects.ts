@@ -12,6 +12,7 @@ export const projects: Project[] = [
     tech: ["Next.js", "Express", "MongoDB", "Tailwind CSS"],
     category: "Marketplace",
     image: "/images/projects/auto-market.svg",
+    imageAlt: "AutoMarket Next.js vehicle marketplace web application",
     demo: "https://auto-market-neon.vercel.app",
     featured: true,
   },
@@ -26,6 +27,7 @@ export const projects: Project[] = [
     tech: ["MERN Stack", "Express", "MongoDB", "JWT Auth"],
     category: "Business Management",
     image: "/images/projects/auto-workshop.svg",
+    imageAlt: "MERN Stack auto workshop management dashboard",
     demo: "https://automobile-workshop-management.vercel.app",
     featured: true,
   },
@@ -40,6 +42,7 @@ export const projects: Project[] = [
     tech: ["React", "Node.js", "MongoDB", "Tailwind CSS"],
     category: "E-Commerce",
     image: "/images/projects/bookstore.svg",
+    imageAlt: "Bookstore React e-commerce storefront web application",
     demo: "https://bookstore-peach-seven.vercel.app",
   },
   {
@@ -52,6 +55,7 @@ export const projects: Project[] = [
     tech: ["React", "Tailwind CSS", "Node.js"],
     category: "Business Website",
     image: "/images/projects/car-spa.svg",
+    imageAlt: "Car Spa business website with service booking flow",
     demo: "https://car-spa-ruddy.vercel.app",
   },
   {
@@ -65,6 +69,7 @@ export const projects: Project[] = [
     tech: ["Next.js 15", "Tailwind CSS v4", "Express", "MongoDB"],
     category: "Digital Agency",
     image: "/images/projects/galaxy-nova.svg",
+    imageAlt: "Galaxy Nova Technology Next.js digital agency website",
     demo: "https://galaxy-nova-technology.vercel.app",
     featured: true,
   },
@@ -78,6 +83,7 @@ export const projects: Project[] = [
     tech: ["React", "Next.js", "Tailwind CSS"],
     category: "Corporate Website",
     image: "/images/projects/global-info-technology.svg",
+    imageAlt: "Global Info Technology corporate website frontend",
     demo: "https://globalinfotechnology-frontend.vercel.app",
   },
   {
@@ -91,6 +97,7 @@ export const projects: Project[] = [
     tech: ["MERN Stack", "Google Places API", "Express", "MongoDB"],
     category: "Lead Generation",
     image: "/images/projects/google-maps-lead-finder.svg",
+    imageAlt: "Google Maps lead generation web application dashboard",
     demo: "https://google-maps-lead-finder-delta.vercel.app",
     featured: true,
   },
@@ -104,6 +111,7 @@ export const projects: Project[] = [
     tech: ["MERN Stack", "Express", "MongoDB"],
     category: "CRM",
     image: "/images/projects/umrah-crm.svg",
+    imageAlt: "Custom CRM dashboard for Umrah travel operations",
     demo: "https://umrah-crm.vercel.app",
   },
   {
@@ -116,6 +124,7 @@ export const projects: Project[] = [
     tech: ["React", "Next.js", "Tailwind CSS"],
     category: "Healthcare",
     image: "/images/projects/health-medicine.svg",
+    imageAlt: "Health and Medicine healthcare services website",
     demo: "https://health-medicine-r4np.vercel.app",
   },
   {
@@ -128,6 +137,7 @@ export const projects: Project[] = [
     tech: ["React", "Tailwind CSS"],
     category: "Landing Page",
     image: "/images/projects/landing-page.svg",
+    imageAlt: "Conversion-focused marketing landing page design",
     demo: "https://landing-page-website-pearl.vercel.app",
   },
   {
@@ -140,6 +150,7 @@ export const projects: Project[] = [
     tech: ["React", "Tailwind CSS", "Framer Motion"],
     category: "Hospitality",
     image: "/images/projects/mystic-paradise.svg",
+    imageAlt: "Mystic Paradise hospitality and resort brand website",
     demo: "https://mystic-paradise.vercel.app",
   },
   {
@@ -152,6 +163,7 @@ export const projects: Project[] = [
     tech: ["React", "Next.js", "Tailwind CSS"],
     category: "Institutional",
     image: "/images/projects/welfare-party.svg",
+    imageAlt: "Welfare Party Rajasthan institutional website",
     demo: "https://welfare-party-rajasthan.vercel.app",
   },
   {
@@ -164,6 +176,7 @@ export const projects: Project[] = [
     tech: ["React", "Next.js", "Tailwind CSS"],
     category: "Institutional",
     image: "/images/projects/wpi-rajasthan.svg",
+    imageAlt: "WPI Rajasthan institutional outreach website",
     demo: "https://wpi-rajasthan.vercel.app",
   },
   {
@@ -176,6 +189,7 @@ export const projects: Project[] = [
     tech: ["React", "Node.js", "YouTube Data API"],
     category: "Creator Tools",
     image: "/images/projects/youtuber-web-app.svg",
+    imageAlt: "YouTuber Web App creator dashboard using YouTube Data API",
     demo: "https://youtuber-web-app.vercel.app",
   },
 ];

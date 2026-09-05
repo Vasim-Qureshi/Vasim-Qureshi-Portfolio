@@ -161,14 +161,12 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.12 }}
             className="mt-5 max-w-lg text-sm leading-relaxed text-mist-400 sm:mt-6 sm:text-lg"
           >
-            I&apos;m{" "}
-            <span className="text-mist-200">
-              {SITE.name}
-            </span>{" "}
-            — a self-taught Full Stack Developer from{" "}
-            {SITE.location}, shipping production MERN and
-            Next.js applications without a CS degree to back it
-            up. Just real, working code.
+            MERN Stack, React &amp; Next.js developer building fast,
+            scalable, AI-powered web applications. I&apos;m{" "}
+            <span className="text-mist-200">{SITE.name}</span> — a
+            self-taught Full Stack Developer from {SITE.location},
+            shipping production-ready code without a CS degree to
+            back it up. Just real, working software.
           </motion.p>
 
           {/* CTA Buttons */}

@@ -29,8 +29,8 @@ export function About() {
       <div className="grid gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
         <SectionHeading
           // eyebrow="// 01_about"
-          title="No degree. No company badge. Just shipped software."
-          description={`I'm ${SITE.name}, a self-taught Full Stack Developer based in ${SITE.location}. I learned by building — real, working products, not just tutorials.`}
+          title="About Vasim Qureshi — Full Stack Web Developer in Jaipur"
+          description={`No degree, no company badge — just shipped software. I'm ${SITE.name}, a self-taught Full Stack Developer in Jaipur, Rajasthan building real, production-ready web applications with the MERN stack and Next.js.`}
         />
 
         <div className="space-y-8">
@@ -89,6 +89,13 @@ export function About() {
               ))}
             </div>
           </div>
+
+          <a
+            href="#services"
+            className="inline-block font-mono-tight text-sm text-mist-400 underline decoration-ink-600 underline-offset-4 transition-colors hover:text-brass-300 hover:decoration-brass-400"
+          >
+            See Website Development Services →
+          </a>
         </div>
       </div>
     </section>

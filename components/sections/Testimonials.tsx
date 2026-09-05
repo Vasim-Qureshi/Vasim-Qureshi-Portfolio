@@ -14,7 +14,7 @@ export function Testimonials() {
     >
       <SectionHeading
         // eyebrow="// 06_testimonials"
-        title="What clients say after launch"
+        title="Client Reviews for Website & Web Application Development"
         align="center"
         className="mb-16"
       />

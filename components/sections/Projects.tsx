@@ -17,8 +17,8 @@ export function Projects() {
       <div className="container-px mx-auto max-w-7xl">
         <SectionHeading
           // eyebrow="// 04_projects"
-          title="Selected work"
-          description="Live, deployed projects — from schema design to production. Every link below is a working application."
+          title="Full Stack Web Development Projects & Portfolio"
+          description="Live, deployed MERN Stack and Next.js projects — from schema design to production. Every link below is a working web application."
           className="mb-16"
         />
 
@@ -35,7 +35,7 @@ export function Projects() {
                 <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-ink-600 bg-ink-700">
                   <Image
                     src={project.image}
-                    alt={`${project.title} preview`}
+                    alt={project.imageAlt}
                     fill
                     sizes="(min-width: 1024px) 50vw, 100vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -96,6 +96,13 @@ export function Projects() {
             </motion.div>
           ))}
         </div>
+
+        <a
+          href="#contact"
+          className="mt-8 inline-block font-mono-tight text-sm text-mist-400 underline decoration-ink-600 underline-offset-4 transition-colors hover:text-brass-300 hover:decoration-brass-400"
+        >
+          Hire a Full Stack Developer in Jaipur →
+        </a>
       </div>
     </section>
   );

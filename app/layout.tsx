@@ -28,8 +28,8 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: `${SITE.name} — ${SITE.role}`,
-    template: `%s — ${SITE.name}`,
+    default: SITE.title,
+    template: `%s | ${SITE.name}`,
   },
   description: SITE.description,
   keywords: [...SITE.keywords],
@@ -51,22 +51,22 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: SITE.url,
-    title: `${SITE.name} — ${SITE.role}`,
-    description: SITE.description,
+    title: SITE.ogTitle,
+    description: SITE.ogDescription,
     siteName: SITE.name,
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: `${SITE.name} — ${SITE.role}`,
+        alt: SITE.ogTitle,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE.name} — ${SITE.role}`,
-    description: SITE.description,
+    title: SITE.ogTitle,
+    description: SITE.twitterDescription,
     images: ["/og-image.png"],
   },
   icons: {
@@ -89,7 +89,7 @@ const jsonLd = {
     addressCountry: "IN",
   },
   sameAs: [SITE.social.github, SITE.social.linkedin, SITE.social.twitter],
-  knowsAbout: [...SITE.keywords],
+  knowsAbout: [...SITE.knowsAbout],
 };
 
 export default function RootLayout({

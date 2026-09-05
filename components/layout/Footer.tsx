@@ -16,6 +16,9 @@ export function Footer() {
             <p className="mt-2 max-w-xs text-sm text-mist-600">
               {SITE.tagline}
             </p>
+            <p className="mt-1 max-w-xs font-mono-tight text-xs text-mist-800">
+              {SITE.roleLocation} · {SITE.location}
+            </p>
           </div>
 
           <nav className="flex flex-wrap gap-x-6 gap-y-2">

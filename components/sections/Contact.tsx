@@ -52,8 +52,8 @@ export function Contact() {
         <div>
           <SectionHeading
             // eyebrow="// 07_contact"
-            title="Let's build something that ships"
-            description="Have a project, a role, or just a question about the stack? I read every message myself."
+            title="Hire a Full Stack Developer in Jaipur"
+            description="Looking to hire a Full Stack Developer in Jaipur for your next website or web application? Share the details — I read every message myself."
             className="mb-10"
           />
 

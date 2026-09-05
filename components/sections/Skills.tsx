@@ -14,8 +14,8 @@ export function Skills() {
       <div className="container-px mx-auto max-w-7xl">
         <SectionHeading
           // eyebrow="// 02_skills"
-          title="Tools I reach for every day"
-          description="A practical, production-tested stack — chosen for shipping speed and reliability, not resume padding."
+          title="Full Stack Development Skills & Technologies"
+          description="A practical, production-tested MERN Stack and Next.js toolkit — chosen for shipping speed and reliability, not resume padding."
           align="left"
           className="mb-16"
         />

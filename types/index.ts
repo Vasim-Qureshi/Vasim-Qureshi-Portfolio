@@ -7,6 +7,7 @@ export interface Project {
   tech: string[];
   category: string;
   image: string;
+  imageAlt: string;
   github?: string;
   demo?: string;
   featured?: boolean;

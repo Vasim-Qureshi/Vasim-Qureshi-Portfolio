@@ -12,7 +12,8 @@ export function Experience() {
         <div>
           <SectionHeading
             // eyebrow="// 05_experience"
-            title="Where the work actually happened"
+            title="Freelance & Independent Full Stack Developer Experience"
+            description="Independent, freelance full stack development work — from planning and architecture to deployment and support, for clients in Jaipur and remotely across India."
             className="mb-12"
           />
 

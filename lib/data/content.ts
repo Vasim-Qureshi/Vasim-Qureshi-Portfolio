@@ -8,7 +8,7 @@ import {
 
 export const skillGroups: SkillGroup[] = [
   {
-    category: "Frontend",
+    category: "Frontend Development — React & Next.js",
     items: [
       { name: "React", level: 92 },
       { name: "Next.js", level: 90 },
@@ -19,7 +19,7 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    category: "Backend",
+    category: "Backend Development — Node.js, Express & MongoDB",
     items: [
       { name: "Node.js", level: 88 },
       { name: "Express.js", level: 86 },
@@ -30,7 +30,7 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    category: "Tools & Platforms",
+    category: "Development Tools, Cloud & Deployment",
     items: [
       { name: "Git & GitHub", level: 90 },
       { name: "Postman", level: 88 },
@@ -54,30 +54,30 @@ export const skillGroups: SkillGroup[] = [
 
 export const services: ServiceItem[] = [
   {
-    title: "Website Development",
+    title: "Custom Website Development Services",
     description:
-      "End-to-end business websites and landing pages built for speed and conversion.",
+      "End-to-end custom business websites and landing pages built for speed, SEO and conversion.",
     icon: "Globe",
     deliverables: ["Business websites", "Landing pages", "Responsive builds"],
   },
   {
-    title: "Admin Dashboards",
+    title: "Custom Admin Dashboard Development",
     description:
-      "Custom dashboards for managing operations, inventory, and reporting.",
+      "Custom admin dashboards and CRM systems for managing operations, inventory, and reporting.",
     icon: "LayoutDashboard",
     deliverables: ["Role-based access", "Data visualization", "CRUD workflows"],
   },
   {
-    title: "AI & API Integration",
+    title: "AI Integration & API Development Services",
     description:
-      "Wiring AI models and third-party services directly into your product.",
+      "AI integration and REST API development — wiring AI models and third-party services directly into your product.",
     icon: "Sparkles",
     deliverables: ["OpenAI integration", "Automation workflows", "Webhooks"],
   },
   {
-    title: "Performance & SEO",
+    title: "Website Performance Optimization & Technical SEO",
     description:
-      "Faster load times, cleaner Core Web Vitals, and better search visibility.",
+      "Technical SEO and Core Web Vitals optimization for faster load times and better search visibility.",
     icon: "Gauge",
     deliverables: ["Core Web Vitals audit", "Technical SEO", "Bug fixing"],
   },

@@ -18,8 +18,8 @@ export function Services() {
     <section id="services" className="container-px mx-auto max-w-7xl py-28 sm:py-36">
       <SectionHeading
         // eyebrow="// 03_services"
-        title="What I can build for you"
-        description="Scoped, production-ready engagements — from a single landing page to a full internal platform."
+        title="Website & Web Application Development Services in Jaipur"
+        description="Scoped, production-ready website and web application development services for businesses in Jaipur and beyond — from a single landing page to a full internal platform."
         className="mb-16"
       />
 
@@ -59,6 +59,13 @@ export function Services() {
           );
         })}
       </div>
+
+      <a
+        href="#projects"
+        className="mt-8 inline-block font-mono-tight text-sm text-mist-400 underline decoration-ink-600 underline-offset-4 transition-colors hover:text-brass-300 hover:decoration-brass-400"
+      >
+        Explore Full Stack Web Development Projects →
+      </a>
     </section>
   );
 }
