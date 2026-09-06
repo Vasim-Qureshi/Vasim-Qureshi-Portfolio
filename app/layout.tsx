@@ -102,6 +102,7 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
       <head>
+        <meta name="google-site-verification" content="CZy0ZiNSGnNa29JANC14JhmSaxcJRN-BLQIeo9Vt6AQ" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
